@@ -1,4 +1,4 @@
-# Meshack Mutinda | Python + AI Automation and Web Apps for Kenyan Businesses
+# Meshack Mutinda | Python + AI Automation and Web Apps for Businesses
 
 Nairobi, Kenya. I build web apps and AI tools that remove manual work for chamas, SACCOs and small businesses, so tracking, reporting and repeated writing take seconds instead of hours.
 
